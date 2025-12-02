@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Medical Store - Splash Screen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="splash-container">
+        <div class="splash-content">
+            <div class="logo">
+                <i class="fas fa-clinic-medical"></i>
+                <h1>علی میڈیکل سٹور</h1>
+                <p>ڈالو والی</p>
+            </div>
+            <div class="loading">
+                <div class="loader"></div>
+                <p>لوڈ ہو رہا ہے...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Redirect to main.html after 3 seconds
+        setTimeout(() => {
+            window.location.href = "main.html";
+        }, 3000);
+        
+        // Add vibration and zoom effect
+        setTimeout(() => {
+            document.querySelector('.splash-content').classList.add('vibrate');
+        }, 1000);
+    </script>
+</body>
+</html>
